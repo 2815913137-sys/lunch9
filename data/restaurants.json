@@ -1,0 +1,8 @@
+[
+  {"id":"r001","name":"潮发潮汕牛肉火锅","category":"牛肉火锅","distance":320,"walk":5,"rating":4.7,"price":68,"tags":["近","评分高","适合聊天"],"soloReason":"距离公司近，适合想认真吃一顿的午餐。","buddyReason":"口味接受度高，适合第一次约饭时共同选择。"},
+  {"id":"r002","name":"一碗好面","category":"汤粉面","distance":180,"walk":3,"rating":4.5,"price":32,"tags":["出餐快","适合一人食","预算友好"],"soloReason":"出餐快、翻台快，适合一个人高效解决午餐。","buddyReason":"适合时间紧张的组合，点餐简单不尴尬。"},
+  {"id":"r003","name":"绿盒轻食","category":"轻食","distance":520,"walk":8,"rating":4.4,"price":42,"tags":["清淡","少油","安静"],"soloReason":"环境安静，适合想自己放空的午餐。","buddyReason":"适合轻聊天，不会太吵。"},
+  {"id":"r004","name":"楼下咖啡简餐","category":"咖啡简餐","distance":240,"walk":4,"rating":4.3,"price":48,"tags":["轻松","可办公","不排队"],"soloReason":"适合简单吃一点，也适合午休时短暂停留。","buddyReason":"场景轻松，适合不想太正式的第一次午餐。"},
+  {"id":"r005","name":"芈重山老火锅","category":"四川火锅","distance":680,"walk":11,"rating":4.6,"price":78,"tags":["重口","热闹","人气高"],"soloReason":"适合今天特别想吃重口时选择。","buddyReason":"氛围热闹，适合愿意多聊几句的午餐。"},
+  {"id":"r006","name":"小满粤式饭堂","category":"精致粤菜","distance":760,"walk":12,"rating":4.8,"price":58,"tags":["舒服","评分高","稳定"],"soloReason":"菜品稳定，不知道吃什么时可以闭眼选。","buddyReason":"口味温和，适合作为双方折中选择。"}
+]

@@ -1,0 +1,13 @@
+{
+  "name": "lunch-buddy-v1-1-clean-branches",
+  "version": "1.1.0",
+  "private": true,
+  "description": "午饭搭子 V1.1 双分支纯净版，可部署到 GitHub Pages / Vercel 的静态网页项目。",
+  "scripts": {
+    "dev": "python3 -m http.server 5173",
+    "build": "rm -rf dist && mkdir -p dist && cp -r index.html styles.css app.js data assets docs README.md dist/",
+    "preview": "python3 -m http.server 4173 -d dist"
+  },
+  "keywords": ["lunch", "buddy", "static-site", "vercel", "github-pages"],
+  "license": "MIT"
+}
